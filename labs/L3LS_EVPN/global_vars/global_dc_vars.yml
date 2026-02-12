@@ -99,7 +99,7 @@ l3_edge:
 # Login Banner
 custom_structured_configuration_banners:
   motd: |
-    You shall not pass. Unless you are authorized. Then you shall pass.
+    You shall not pass. Unless you are authorized. Then you shall pass. Justin is cool. 
     EOF
 
 # Syslog

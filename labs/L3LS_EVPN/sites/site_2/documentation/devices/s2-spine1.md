@@ -48,7 +48,7 @@
 #### MOTD Banner
 
 ```text
-You shall not pass. Unless you are authorized. Then you shall pass.
+You shall not pass. Unless you are authorized. Then you shall pass. Justin is cool. 
 EOF
 ```
 

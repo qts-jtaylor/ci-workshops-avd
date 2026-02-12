@@ -4,11 +4,7 @@ aaa_authorization:
 aaa_root:
   disabled: true
 banners:
-  motd: 'You shall not pass. Unless you are authorized. Then you shall pass.
-
-    EOF
-
-    '
+  motd: "You shall not pass. Unless you are authorized. Then you shall pass. Justin is cool. \nEOF\n"
 config_end: true
 daemon_terminattr:
   cvaddrs:
